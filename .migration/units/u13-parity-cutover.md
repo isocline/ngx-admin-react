@@ -29,5 +29,6 @@
 
 Angular source remains untouched at `/home/xsko/ngx-admin` (reference on port 18080). The React app is the sole application in the target repository `isocline/ngx-admin-react`; its dev/preview port is 18081.
 
-Commit created locally on `main`: `Convert ngx-admin Angular app to React + Vite`.
-Push attempted to `origin main`, but this environment has no GitHub credentials (HTTPS username prompt disabled; SSH key not authorized), so the commit still needs to be pushed after authentication is configured.
+Committed on `main` and pushed to `origin/main` (`isocline/ngx-admin-react`):
+- `94e8061` Convert ngx-admin Angular app to React + Vite
+- `40f91c3` Allow external host access to dev server on port 18081
