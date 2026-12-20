@@ -1,0 +1,24 @@
+/*
+ * Local fixes for styles that Angular's emulated view encapsulation kept inside
+ * child components, but that the extracted global CSS selectors reach through
+ * descendant tags.
+ */
+
+/* The rooms layout rule targets the outer card only in Angular. */
+.ngx-scope-ngx-rooms > nb-card {
+  flex-direction: row;
+}
+
+.ngx-scope-ngx-rooms ngx-player > nb-card,
+.ngx-scope-ngx-rooms ngx-room-selector > nb-card {
+  flex-direction: column;
+}
+
+/* Temperature component style needs to win over the tabset base component style. */
+ngx-temperature.ngx-scope-unknown-56 nb-tab.content-active {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  height: 100%;
+}

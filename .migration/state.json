@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "source": "angular",
+  "flavor": "angular",
+  "strategy": "cutover",
+  "secondary_strategies": [],
+  "phase": "complete",
+  "plan_approved": true,
+  "next_unit": null,
+  "units": [
+    {
+      "id": "u01-scaffold",
+      "title": "React scaffold, shared theme/layout, mock data, auth",
+      "status": "done",
+      "depends_on": []
+    },
+    {
+      "id": "u02-dashboard",
+      "title": "E-commerce dashboard (/pages/dashboard)",
+      "status": "done",
+      "depends_on": [
+        "u01-scaffold"
+      ]
+    },
+    {
+      "id": "u03-iot-dashboard",
+      "title": "IoT dashboard (/pages/iot-dashboard)",
+      "status": "done",
+      "depends_on": [
+        "u01-scaffold"
+      ]
+    },
+    {
+      "id": "u04-layout",
+      "title": "Layout pages: stepper, list, infinite-list, accordion, tabs",
+      "status": "done",
+      "depends_on": [
+        "u01-scaffold"
+      ]
+    },
+    {
+      "id": "u05-forms",
+      "title": "Forms pages: inputs, layouts, buttons, datepicker",
+      "status": "done",
+      "depends_on": [
+        "u01-scaffold"
+      ]
+    },
+    {
+      "id": "u06-ui-features",
+      "title": "UI features: grid, icons, typography, search-fields",
+      "status": "done",
+      "depends_on": [
+        "u01-scaffold"
+      ]
+    },
+    {
+      "id": "u07-modal-overlays",
+      "title": "Modal & overlays: dialog, window, popover, tooltip, toastr",
+      "status": "done",
+      "depends_on": [
+        "u01-scaffold"
+      ]
+    },
+    {
+      "id": "u08-extra-components",
+      "title": "Extra components: calendar, progress-bar, spinner, alert, calendar-kit, chat",
+      "status": "done",
+      "depends_on": [
+        "u01-scaffold"
+      ]
+    },
+    {
+      "id": "u09-maps",
+      "title": "Maps: gmaps, leaflet, bubble, searchmap",
+      "status": "done",
+      "depends_on": [
+        "u01-scaffold"
+      ]
+    },
+    {
+      "id": "u10-charts",
+      "title": "Charts: echarts, d3, chartjs",
+      "status": "done",
+      "depends_on": [
+        "u01-scaffold"
+      ]
+    },
+    {
+      "id": "u11-editors",
+      "title": "Editors: tinymce, ckeditor",
+      "status": "done",
+      "depends_on": [
+        "u01-scaffold"
+      ]
+    },
+    {
+      "id": "u12-tables",
+      "title": "Tables & data: smart-table, tree-grid",
+      "status": "done",
+      "depends_on": [
+        "u01-scaffold"
+      ]
+    },
+    {
+      "id": "u13-parity-cutover",
+      "title": "Not-found, tests, parity review, build, cutover",
+      "status": "done",
+      "depends_on": [
+        "u02-dashboard",
+        "u03-iot-dashboard",
+        "u04-layout",
+        "u05-forms",
+        "u06-ui-features",
+        "u07-modal-overlays",
+        "u08-extra-components",
+        "u09-maps",
+        "u10-charts",
+        "u11-editors",
+        "u12-tables"
+      ]
+    }
+  ],
+  "updated": "2026-12-20"
+}

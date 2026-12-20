@@ -1,0 +1,20 @@
+/* Page-local styles missing from the extracted component CSS. */
+.ngx-popovers-page ngx-popovers nb-card-body,
+.ngx-scope-unknown-39 nb-card-body {
+  margin: 0 -0.5rem;
+}
+
+.ngx-popovers-page nb-card-body button,
+.ngx-popovers-page nb-card-body p {
+  margin: 0.5rem 0.5rem 0;
+}
+
+.ngx-popovers-page .popover-card,
+.ngx-scope-ngx-popover-card nb-card {
+  margin: 0;
+  max-width: 20rem;
+}
+
+.ngx-tooltip-popup {
+  pointer-events: none;
+}

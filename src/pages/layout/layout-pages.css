@@ -1,0 +1,79 @@
+/* Styles that were not present in the pre-extracted scope bundle. */
+
+.ngx-scope-nb-stepper .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+.ngx-scope-nb-stepper .header .connector {
+  flex: auto;
+}
+.ngx-scope-nb-stepper .header .step {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.ngx-scope-nb-stepper .header .step.noninteractive {
+  cursor: default;
+}
+.ngx-scope-nb-stepper .header .label-index {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.ngx-scope-nb-stepper .header .label {
+  width: max-content;
+}
+
+.ngx-scope-nb-accordion-item-body {
+  display: block;
+}
+
+.ngx-scope-ngx-infinite-list .infinite-cards nb-card.own-scroll {
+  height: 50vh;
+}
+
+.ngx-scope-unknown-30 nb-tabset {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.ngx-scope-unknown-30 ngx-tab1,
+.ngx-scope-unknown-30 ngx-tab2 {
+  display: block;
+  padding: 1rem 2rem;
+}
+
+/* Base structural rules for nb-route-tabset. */
+.ngx-scope-nb-route-tabset .route-tabset {
+  display: flex;
+  flex-direction: row;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+.ngx-scope-nb-route-tabset .route-tabset .route-tab {
+  margin-bottom: -1px;
+  text-align: center;
+  padding: 0;
+}
+.ngx-scope-nb-route-tabset .route-tabset .route-tab.active a:before {
+  display: block;
+}
+.ngx-scope-nb-route-tabset .route-tabset .route-tab a {
+  position: relative;
+  text-decoration: none;
+  display: inline-block;
+}
+.ngx-scope-nb-route-tabset .route-tabset .route-tab a:before {
+  position: absolute;
+  content: "";
+  width: 100%;
+  border-radius: 3px;
+  bottom: -2px;
+  left: 0;
+}
+.ngx-scope-nb-route-tabset .route-tabset .route-tab a nb-icon {
+  vertical-align: middle;
+}

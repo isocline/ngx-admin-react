@@ -1,0 +1,229 @@
+/*
+ * Structural Nebular styles that are otherwise emitted as Angular component
+ * styles (not part of the extracted global CSS). Scoped to the ecommerce page.
+ */
+
+/* Flip card (NbFlipCard) */
+:where(.ngx-scope-ngx-ecommerce) nb-flip-card {
+  display: block;
+  min-width: 0;
+  perspective: 1200px;
+  position: relative;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-flip-card.flipped .flipcard-body {
+  transform: rotateY(-180deg);
+}
+:where(.ngx-scope-ngx-ecommerce) nb-flip-card.flipped .flipcard-body .front-container {
+  opacity: 0;
+  transition: opacity 0s 0.25s;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-flip-card.flipped .flipcard-body .front-container .flip-button {
+  opacity: 0;
+  z-index: -1;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-flip-card.flipped .flipcard-body .back-container {
+  backface-visibility: visible;
+  -webkit-backface-visibility: visible;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-flip-card .flipcard-body {
+  display: flex;
+  transition: transform 0.5s;
+  transform-style: preserve-3d;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-flip-card .flipcard-body .front-container,
+:where(.ngx-scope-ngx-ecommerce) nb-flip-card .flipcard-body .back-container {
+  flex: 1;
+  height: fit-content;
+  overflow: auto;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-flip-card .flipcard-body .front-container .flip-button,
+:where(.ngx-scope-ngx-ecommerce) nb-flip-card .flipcard-body .back-container .flip-button {
+  cursor: pointer;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  opacity: 1;
+  transition: opacity 0s 0.15s;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-flip-card .flipcard-body .front-container {
+  backface-visibility: visible;
+  -webkit-backface-visibility: visible;
+  transition: opacity 0s 0.2s;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-flip-card .flipcard-body .back-container {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform: rotateY(180deg);
+}
+
+/* Reveal card (NbRevealCard) */
+:where(.ngx-scope-ngx-ecommerce) nb-reveal-card {
+  display: block;
+  position: relative;
+  overflow: hidden;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-reveal-card .second-card-container {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  left: 0;
+  overflow: hidden;
+  transition: top 0s 0.5s;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-reveal-card nb-card-front nb-card,
+:where(.ngx-scope-ngx-ecommerce) nb-reveal-card nb-card-back nb-card {
+  box-shadow: none;
+  margin: 0;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-reveal-card nb-card-front {
+  display: block;
+  height: 100%;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-reveal-card nb-card-back {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  width: 100%;
+  transition: top 0.5s;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-reveal-card .reveal-button {
+  cursor: pointer;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  transform: rotate(180deg);
+  transition: transform 0.3s;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-reveal-card.revealed .second-card-container {
+  top: 0;
+  transition: none;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-reveal-card.revealed .second-card-container nb-card-back {
+  top: 0;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-reveal-card.revealed .reveal-button {
+  transform: none;
+}
+
+/* Tabset (NbTabset) */
+:where(.ngx-scope-ngx-ecommerce) nb-tabset .full-width .tabset,
+:where(.ngx-scope-ngx-ecommerce) nb-tabset.full-width .tabset {
+  justify-content: space-around;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-tabset nb-tab {
+  flex: 1;
+  -ms-flex: 1 1 auto;
+  overflow: auto;
+  display: none;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-tabset nb-tab.content-active {
+  display: block;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-tabset .tabset {
+  display: flex;
+  flex-direction: row;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-tabset .tabset .tab {
+  margin-bottom: -1px;
+  text-align: center;
+  position: relative;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-tabset .tabset .tab.active a::before {
+  display: block;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-tabset .tabset .tab a {
+  display: flex;
+  position: relative;
+  text-decoration: none;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-tabset .tabset .tab a::before {
+  position: absolute;
+  content: '';
+  width: 100%;
+  border-radius: 3px;
+  bottom: -2px;
+  left: 0;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-tabset .tabset .tab a nb-icon {
+  vertical-align: middle;
+}
+[dir='ltr'] :where(.ngx-scope-ngx-ecommerce) nb-tabset .tabset .tab a nb-icon + span {
+  margin-left: 0.5rem;
+}
+[dir='rtl'] :where(.ngx-scope-ngx-ecommerce) nb-tabset .tabset .tab a nb-icon + span {
+  margin-right: 0.5rem;
+}
+
+/* Select (NbSelect) structural */
+:where(.ngx-scope-ngx-ecommerce) nb-select {
+  display: inline-block;
+  max-width: 100%;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-select.full-width {
+  width: 100%;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-select .select-button {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-transform: none;
+  white-space: nowrap;
+}
+[dir='ltr'] :where(.ngx-scope-ngx-ecommerce) nb-select .select-button {
+  text-align: left;
+}
+[dir='rtl'] :where(.ngx-scope-ngx-ecommerce) nb-select .select-button {
+  text-align: right;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-select .select-button nb-icon {
+  font-size: 1.5em;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  transition-duration: 0.15s;
+  transition-property: transform;
+  transition-timing-function: ease-in;
+}
+[dir='ltr'] :where(.ngx-scope-ngx-ecommerce) nb-select .select-button nb-icon {
+  right: 0.5rem;
+}
+[dir='rtl'] :where(.ngx-scope-ngx-ecommerce) nb-select .select-button nb-icon {
+  left: 0.5rem;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-select.open .select-button nb-icon {
+  transform: translateY(-50%) rotate(180deg);
+}
+
+/* List (NbList / NbListItem) structural */
+:where(.ngx-scope-ngx-ecommerce) nb-list {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  overflow: auto;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-list-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex: 0 0 auto;
+}
+
+/* Progress bar (NbProgressBar) structural */
+:where(.ngx-scope-ngx-ecommerce) nb-progress-bar {
+  display: block;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-progress-bar .progress-container {
+  overflow: hidden;
+}
+:where(.ngx-scope-ngx-ecommerce) nb-progress-bar .progress-value {
+  height: 100%;
+  text-align: center;
+  overflow: hidden;
+}

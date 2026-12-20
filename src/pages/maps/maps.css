@@ -1,0 +1,110 @@
+.keyless-map {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background-color: #e8ece9;
+  background-image:
+    linear-gradient(115deg, transparent 42%, #ffffff 42%, #ffffff 45%, transparent 45%),
+    linear-gradient(65deg, transparent 58%, #fbf8ee 58%, #fbf8ee 64%, transparent 64%),
+    radial-gradient(circle at 67% 26%, #b9dcf4 0 9%, transparent 9.5%),
+    radial-gradient(circle at 18% 72%, #cfe8c4 0 17%, transparent 17.5%),
+    radial-gradient(circle at 82% 70%, #cfe8c4 0 14%, transparent 14.5%),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.8) 1px, transparent 1px),
+    linear-gradient(0deg, rgba(255, 255, 255, 0.8) 1px, transparent 1px);
+  background-size: auto, auto, auto, auto, auto, 64px 64px, 64px 64px;
+}
+
+.keyless-map::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.35), transparent 22%, transparent 78%, rgba(0, 0, 0, 0.04));
+  pointer-events: none;
+}
+
+.keyless-map-pin {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -100%);
+  width: 38px;
+  height: 48px;
+  filter: drop-shadow(0 4px 5px rgba(0, 0, 0, 0.3));
+  z-index: 2;
+}
+
+.keyless-map-pin::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 32px;
+  height: 32px;
+  transform: translateX(-50%);
+  border-radius: 50% 50% 50% 0;
+  background: #ea4335;
+  transform: translateX(-50%) rotate(-45deg);
+  border: 2px solid #ffffff;
+  box-sizing: border-box;
+}
+
+.keyless-map-pin::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 10px;
+  width: 10px;
+  height: 10px;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: #ffffff;
+}
+
+.keyless-map-note {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  z-index: 3;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.94);
+  color: #1a2138;
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.16);
+  max-width: calc(100% - 32px);
+}
+
+.keyless-map-note strong {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.keyless-map-coords {
+  position: absolute;
+  right: 12px;
+  bottom: 16px;
+  z-index: 3;
+  padding: 5px 10px;
+  border-radius: 4px;
+  background: rgba(26, 33, 56, 0.78);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-family: monospace;
+}
+
+.keyless-map-badge {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  z-index: 3;
+  padding: 4px 9px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #8f9bb3;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+}

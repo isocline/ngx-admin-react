@@ -1,0 +1,80 @@
+/* Scoped component rules that were missing from the pre-extracted bundle. */
+
+.ngx-scope-unknown-23 nb-card-body {
+  overflow: visible;
+  padding-top: 0;
+}
+.ngx-scope-unknown-23 nb-card-body > * {
+  margin-top: 1rem;
+}
+.ngx-scope-unknown-23 .full-name-inputs,
+.ngx-scope-unknown-23 .validation-checkboxes {
+  display: flex;
+  margin: 1rem -0.5rem 0;
+}
+.ngx-scope-unknown-23 .full-name-inputs > *,
+.ngx-scope-unknown-23 .validation-checkboxes > * {
+  margin: 0 0.5rem;
+}
+.ngx-scope-unknown-23 .checkbox-radio {
+  display: flex;
+}
+.ngx-scope-unknown-23 .demo-items {
+  flex: 1 0 33%;
+}
+
+.ngx-scope-unknown-24 nb-checkbox {
+  margin-bottom: 1rem;
+}
+.ngx-scope-unknown-24 .form-inline [fullwidth] {
+  flex: 1;
+}
+.ngx-scope-unknown-24 .form-inline > * {
+  margin: 0 1.5rem 1.5rem 0;
+}
+.ngx-scope-unknown-24 nb-card.inline-form-card nb-card-body {
+  padding-bottom: 0;
+}
+
+.ngx-scope-unknown-21 nb-action a.icon-container {
+  position: relative;
+}
+.ngx-scope-unknown-21 nb-action a.icon-container:hover,
+.ngx-scope-unknown-21 nb-action a.icon-container:focus {
+  text-decoration: none;
+}
+.ngx-scope-unknown-21 nb-action nb-icon:hover {
+  cursor: pointer;
+}
+
+.ngx-scope-nb-calendar-day-picker .days-container {
+  width: 100%;
+}
+
+/* Base structural rules for NbSelect / NbRouteTabset extracted component styles. */
+.ngx-scope-nb-select .select-button {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-transform: none;
+  white-space: nowrap;
+}
+.ngx-scope-nb-select .select-button nb-icon {
+  font-size: 1.5em;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  transition-duration: 0.15s;
+  transition-property: transform;
+  transition-timing-function: ease-in;
+}
+[dir=ltr] .ngx-scope-nb-select .select-button nb-icon {
+  right: 0.5rem;
+}
+[dir=rtl] .ngx-scope-nb-select .select-button nb-icon {
+  left: 0.5rem;
+}
+.ngx-scope-nb-select.open .select-button nb-icon {
+  transform: translateY(-50%) rotate(180deg);
+}
