@@ -8,11 +8,13 @@ export default defineConfig({
     host: '0.0.0.0',
     port: 18081,
     strictPort: true,
+    allowedHosts: true,
   },
   preview: {
     host: '0.0.0.0',
     port: 18081,
     strictPort: true,
+    allowedHosts: true,
   },
   build: {
     outDir: 'dist',
